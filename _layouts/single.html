@@ -69,6 +69,10 @@ layout: default
           </p>
         {%- endif -%}
 
+        {% if page.code_status %}
+          <p class="code-status" style="font-size: smaller"><strong>Code status:</strong> {{ page.code_status }}</p>
+        {% endif %}
+
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
